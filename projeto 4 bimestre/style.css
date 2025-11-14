@@ -1,0 +1,134 @@
+/* ====== ESTILO GERAL ====== */
+body {
+  font-family: 'Palatino Linotype', 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f3e9;
+  color: #2c2c2c;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+  background-image: url('img/texture.jpg');
+}
+
+/* ====== CABEÇALHO ====== */
+header {
+  background: linear-gradient(135deg, #9b7743, #6a4a1f);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+  border-bottom: 4px solid #d4b483;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #f0e6d2;
+}
+
+/* ====== MENU ====== */
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #d4b483;
+  border-bottom: 2px solid #b9975b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: #3e2b10;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: #b9975b;
+  color: #fff;
+}
+
+nav a.active {
+  background-color: #a67c52;
+  color: #fff;
+}
+
+/* ====== CONTEÚDO ====== */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 3rem;
+  background: rgba(255,255,255,0.8);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  color: #6a4a1f;
+  border-bottom: 2px solid #b9975b;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.7rem;
+}
+
+article p {
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+ul {
+  list-style: square;
+  margin-left: 1.5rem;
+}
+
+/* ====== IMAGENS ====== */
+.image-container {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.image-container img {
+  width: 85%;
+  max-width: 600px;
+  border: 2px solid #b9975b;
+  border-radius: 6px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.image-container img:hover {
+  transform: scale(1.03);
+}
+
+/* ====== RODAPÉ ====== */
+footer {
+  background-color: #6a4a1f;
+  color: #f0e6d2;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.95rem;
+  border-top: 3px solid #d4b483;
+}
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 700px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+  nav a {
+    padding: 0.8rem 1rem;
+  }
+}
