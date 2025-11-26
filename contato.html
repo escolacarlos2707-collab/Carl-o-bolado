@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contato — Lar do Pixel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.jpg" alt="Logo Lar do Pixel" class="logo">
+      <div>
+        <h1 class="site-title">Lar do Pixel</h1>
+        <p class="site-sub">Minecraft, memórias e autocuidado</p>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Menu principal">
+      <button id="navToggle5" class="nav-toggle" aria-expanded="false" aria-controls="navList5">☰</button>
+      <ul id="navList5" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="minecraft.html">Minecraft</a></li>
+        <li><a href="youtubers.html">YouTubers</a></li>
+        <li><a href="autocuidado.html">Autocuidado</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content-wrap">
+    <h2>Deixe sua lembrança ou sugestão</h2>
+
+    <!-- formulário com validação no script.js -->
+    <form id="commentForm" novalidate>
+      <div class="form-row">
+        <label for="name">Nome *</label>
+        <input id="name" name="name" type="text" required minlength="2" placeholder="Seu nome">
+        <span class="error" id="err-name" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" required placeholder="seu@email.com">
+        <span class="error" id="err-email" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="type">Tipo</label>
+        <select id="type" name="type">
+          <option value="memoria">Memória</option>
+          <option value="sugestao">Sugestão</option>
+          <option value="mensagem">Mensagem</option>
+        </select>
+      </div>
+
+      <div class="form-row" id="messageRow" style="display:none;">
+        <label for="message">Mensagem *</label>
+        <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+        <span class="error" id="err-message" aria-live="polite"></span>
+      </div>
+
+      <div class="form-row actions">
+        <button type="submit" class="btn">Enviar comentário</button>
+      </div>
+
+      <div id="formResult" aria-live="polite" class="form-result"></div>
+    </form>
+
+    <section class="card diagnosis">
+      <h3>Diagnóstico do projeto & dificuldades</h3>
+      <p>Frontend está completo; para persistência de comentários e moderação é preciso backend (ex.: Firebase, Supabase). Dificuldades previstas: otimizar imagens cinematográficas, manter contraste em texturas e implementar moderação automática.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year5"></span> Lar do Pixel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

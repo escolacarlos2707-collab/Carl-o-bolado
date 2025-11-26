@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lar do Pixel — Minecraft & Autocuidado</title>
+
+  <!-- fonte elegante + legível -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- arquivo de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / MENU (igual em todas as páginas) -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.jpg" alt="Logo Lar do Pixel" class="logo">
+      <div>
+        <h1 class="site-title">Lar do Pixel</h1>
+        <p class="site-sub">Minecraft, memórias e autocuidado</p>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Menu principal">
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navList">☰</button>
+      <ul id="navList" class="nav-list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="minecraft.html">Minecraft</a></li>
+        <li><a href="youtubers.html">YouTubers</a></li>
+        <li><a href="autocuidado.html">Autocuidado</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Onde blocos encontram bem-estar</h2>
+        <p>Conectamos a nostalgia e a criatividade de Minecraft com práticas reais de autocuidado — físico e mental. Explore guias, minijogos e referências aos YouTubers que marcaram nossa infância.</p>
+        <a class="cta" href="minecraft.html">Explorar estética</a>
+      </div>
+      <figure class="hero-media">
+        <img src="minecraft.jpg" alt="Visão artística Minecraft" />
+      </figure>
+    </section>
+
+    <section class="three-columns">
+      <article>
+        <h3>Desenvolvimento 1</h3>
+        <p><strong>Minecraft e expressão emocional:</strong> criar e compartilhar construções ajuda a processar lembranças e sentimentos de forma lúdica.</p>
+      </article>
+
+      <article>
+        <h3>Desenvolvimento 2</h3>
+        <p><strong>Autocuidado físico:</strong> técnicas simples para evitar fadiga — pausas ativas, ajustes de ergonomia e micro-exercícios inspirados no jogo.</p>
+      </article>
+
+      <article>
+        <h3>Desenvolvimento 3</h3>
+        <p><strong>Autocuidado mental:</strong> minijogos de atenção plena, espaços comunitários moderados e rotinas de check-in para apoiar o bem-estar.</p>
+      </article>
+    </section>
+
+    <section class="solution card">
+      <h3>Solução para um problema comum</h3>
+      <p>Problema: longas horas jogando sem pausas causam dor, isolamento e estresse. Solução: integração de timers (pomodoro adaptado), mini-rotinas físicas e eventos comunitários com foco em saúde mental (por exemplo, construir um "jardim da gratidão").</p>
+    </section>
+
+    <section class="callout card">
+      <h3>Deixe sua marca</h3>
+      <p>Tem alguma memória com um YouTuber? Vá para a página <a href="contato.html">Contato</a> e compartilhe — lê-se com carinho e validação.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Lar do Pixel — projeto de integração Minecraft & Autocuidado</p>
+    <p class="small">Tecnologias: HTML5 • CSS3 • JavaScript (validação) • Google Fonts</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

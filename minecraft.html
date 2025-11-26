@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minecraft — Estética & Guia — Lar do Pixel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header (mesmo componente) -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.jpg" alt="Logo Lar do Pixel" class="logo">
+      <div>
+        <h1 class="site-title">Lar do Pixel</h1>
+        <p class="site-sub">Minecraft, memórias e autocuidado</p>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Menu principal">
+      <button id="navToggle2" class="nav-toggle" aria-expanded="false" aria-controls="navList2">☰</button>
+      <ul id="navList2" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="minecraft.html" class="active">Minecraft</a></li>
+        <li><a href="youtubers.html">YouTubers</a></li>
+        <li><a href="autocuidado.html">Autocuidado</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content-wrap">
+    <section class="article-hero">
+      <h2>Estética cinematográfica — alto nível</h2>
+      <p>Paleta sóbria, luz dramática e tipografia clássica para causar impacto visual sem perder legibilidade.</p>
+      <img src="construçao.jpg" alt="Construção épica Minecraft" class="feature-img">
+    </section>
+
+    <section class="style-guide card">
+      <h3>Guia de estilização</h3>
+      <ul>
+        <li><strong>Iluminação:</strong> Prefira screenshots com iluminação lateral e efeitos de bloom suaves.</li>
+        <li><strong>Paleta:</strong> âmbar profundo, verde musgo, cinza-pedra e dourado envelhecido.</li>
+        <li><strong>Tipografia:</strong> Cabeçalhos com Cinzel; corpo com Inter para leitura longa.</li>
+        <li><strong>Texturas:</strong> Papel envelhecido leve em cards, bordas arredondadas e sombras profundas.</li>
+      </ul>
+    </section>
+
+    <section class="inspo card">
+      <h3>YouTubers que marcaram a infância</h3>
+      <div class="creator-grid">
+        <article class="creator-card">
+          <img src="13.jpg" alt="Vinicius 13">
+          <h4>Vinicius 13</h4>
+          <p>Estilo aventureiro e humor leve.</p>
+        </article>
+
+        <article class="creator-card">
+          <img src="gams.jpg" alt="Authentic Games">
+          <h4>Authentic Games</h4>
+          <p>Minigames, carisma e construções icônicas.</p>
+        </article>
+
+        <article class="creator-card">
+          <img src="robin.jpg" alt="Robin Hood Gamer">
+          <h4>Robin Hood Gamer</h4>
+          <p>Roleplays criativos e engenhocas.</p>
+        </article>
+
+        <article class="creator-card">
+          <img src="venom.jpg" alt="Venom Extreme">
+          <h4>Venom Extreme</h4>
+          <p>Desafios e momentos intensos.</p>
+        </article>
+
+        <article class="creator-card featured">
+          <img src="logo.jpg" alt="Rezende Evil">
+          <h4>Rezende Evil</h4>
+          <p>O grande destaque — narrativas que marcaram uma geração.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year2"></span> Lar do Pixel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
